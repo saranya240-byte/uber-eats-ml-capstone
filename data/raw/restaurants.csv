@@ -1,0 +1,301 @@
+restaurant_id,restaurant_name,city,restaurant_category,restaurant_rating,avg_preparation_time
+R00001,"Rodriguez, Figueroa and Sanchez",Hyderabad,Biryani,4.2,39
+R00002,Doyle Ltd,Hyderabad,Biryani,3.9,37
+R00003,"Mcclain, Miller and Henderson",Bangalore,Desserts,4.3,17
+R00004,Davis and Sons,Hyderabad,Fast Food,4.8,13
+R00005,"Guzman, Hoffman and Baldwin",Bangalore,Desserts,3.9,21
+R00006,"Gardner, Robinson and Lawrence",Delhi,Biryani,3.9,20
+R00007,Blake and Sons,Bangalore,Desserts,4.8,38
+R00008,"Henderson, Ramirez and Lewis",Delhi,Biryani,4.4,33
+R00009,Garcia-James,Hyderabad,Pizza,3.8,38
+R00010,Abbott-Munoz,Delhi,Biryani,4.3,20
+R00011,Blair PLC,Bangalore,Desserts,3.8,36
+R00012,Dudley Group,Bangalore,Healthy,3.8,21
+R00013,Arnold Ltd,Hyderabad,Desserts,4.1,40
+R00014,"Mcclure, Ward and Lee",Chennai,Chinese,3.0,18
+R00015,Williams and Sons,Bangalore,Fast Food,3.1,31
+R00016,Galloway-Wyatt,Delhi,Indian,3.7,33
+R00017,James Group,Mumbai,Desserts,3.5,18
+R00018,"Flowers, Martin and Kelly",Delhi,Fast Food,4.2,16
+R00019,"Adams, Zuniga and Wong",Mumbai,Chinese,3.5,20
+R00020,"Reid, Ferguson and Sanchez",Chennai,Chinese,3.3,28
+R00021,Gray-Mayo,Mumbai,Chinese,4.7,24
+R00022,"Watts, Robinson and Nguyen",Hyderabad,Desserts,3.9,33
+R00023,Perez Inc,Mumbai,Biryani,4.0,14
+R00024,Morales-Jones,Mumbai,Indian,3.3,25
+R00025,"Walter, Edwards and Rios",Hyderabad,Pizza,3.7,15
+R00026,Wilkerson-Day,Hyderabad,Chinese,4.1,28
+R00027,Baker and Sons,Mumbai,Desserts,3.4,15
+R00028,"Hoffman, Baker and Richards",Chennai,Indian,4.2,19
+R00029,"Ross, Robinson and Bright",Hyderabad,Chinese,3.7,36
+R00030,"Snyder, Campos and Callahan",Mumbai,Desserts,3.9,29
+R00031,Burton Ltd,Hyderabad,Indian,3.7,14
+R00032,Carlson-Cruz,Bangalore,Pizza,4.9,17
+R00033,"Ferrell, Rice and Maddox",Mumbai,Desserts,4.0,22
+R00034,Frazier Inc,Bangalore,Desserts,3.5,26
+R00035,"Dyer, Potter and Mack",Hyderabad,Desserts,4.4,34
+R00036,Rodriguez-Graham,Bangalore,Fast Food,3.4,13
+R00037,Smith-Bowen,Mumbai,Pizza,4.1,10
+R00038,"Baker, Mason and White",Bangalore,Healthy,3.0,10
+R00039,Harrell LLC,Bangalore,Chinese,3.3,17
+R00040,"Romero, Gonzalez and Brooks",Bangalore,Biryani,4.1,14
+R00041,Ryan PLC,Delhi,Indian,4.4,35
+R00042,George Group,Bangalore,Healthy,4.1,13
+R00043,Rodriguez LLC,Delhi,Desserts,3.9,36
+R00044,Allen-Allen,Chennai,Healthy,3.8,32
+R00045,"Arroyo, Miller and Tucker",Bangalore,Chinese,3.3,14
+R00046,Spence PLC,Mumbai,Healthy,3.6,28
+R00047,Anderson Group,Mumbai,Healthy,3.8,15
+R00048,"Martin, Rose and Obrien",Chennai,Biryani,4.5,25
+R00049,Hickman Ltd,Hyderabad,Chinese,4.2,11
+R00050,"Harris, Collins and Carney",Delhi,Desserts,3.1,18
+R00051,"Brooks, Lam and Hayes",Delhi,Indian,4.2,10
+R00052,Walker LLC,Bangalore,Indian,3.8,27
+R00053,Chapman and Sons,Chennai,Indian,3.7,26
+R00054,"Robinson, Jones and Welch",Mumbai,Chinese,4.3,10
+R00055,Jones Inc,Hyderabad,Indian,4.5,17
+R00056,Jones-Young,Mumbai,Pizza,4.5,14
+R00057,"Washington, Ryan and Cummings",Chennai,Desserts,3.6,19
+R00058,"Johnston, Sanchez and Kennedy",Hyderabad,Desserts,3.8,22
+R00059,Lee-Davis,Bangalore,Pizza,4.2,15
+R00060,Gomez-Jenkins,Bangalore,Chinese,4.5,13
+R00061,"Brown, Valdez and Lucas",Chennai,Biryani,3.8,12
+R00062,Powell LLC,Delhi,Biryani,3.9,13
+R00063,Wright and Sons,Chennai,Indian,3.4,38
+R00064,"West, Henderson and Ramirez",Bangalore,Fast Food,3.4,14
+R00065,Baxter Inc,Hyderabad,Pizza,4.4,26
+R00066,Morton-Chase,Chennai,Fast Food,4.7,15
+R00067,Williams PLC,Mumbai,Chinese,4.0,38
+R00068,Novak and Sons,Chennai,Fast Food,4.5,36
+R00069,Russell Group,Chennai,Biryani,4.2,38
+R00070,Hancock Inc,Bangalore,Biryani,3.7,39
+R00071,Gray Group,Mumbai,Desserts,4.2,21
+R00072,House-Glover,Chennai,Healthy,4.8,39
+R00073,Henderson-Bernard,Bangalore,Healthy,4.0,10
+R00074,"Stanley, Tucker and Lee",Hyderabad,Healthy,4.8,30
+R00075,Novak PLC,Hyderabad,Biryani,2.7,14
+R00076,"Daniels, Adkins and Brown",Mumbai,Pizza,4.4,33
+R00077,"Woods, Calhoun and Schmidt",Mumbai,Healthy,4.0,12
+R00078,Yu Inc,Bangalore,Fast Food,3.9,23
+R00079,Jones Inc,Chennai,Chinese,4.0,12
+R00080,"Hensley, Powell and David",Chennai,Chinese,3.0,15
+R00081,"Sanchez, Wheeler and Harvey",Mumbai,Biryani,3.9,20
+R00082,Sandoval-Cunningham,Mumbai,Pizza,4.2,25
+R00083,Donovan-Harris,Mumbai,Fast Food,4.7,35
+R00084,"Edwards, Baker and Anderson",Chennai,Chinese,3.7,35
+R00085,"Evans, Stewart and Walton",Hyderabad,Pizza,3.6,23
+R00086,Smith PLC,Delhi,Pizza,3.7,27
+R00087,"Ferrell, Jones and Lewis",Delhi,Pizza,4.5,27
+R00088,Anderson-Bailey,Delhi,Healthy,4.2,17
+R00089,Suarez LLC,Mumbai,Indian,3.7,28
+R00090,Moore-Bass,Mumbai,Fast Food,4.3,28
+R00091,"Turner, Riggs and Roman",Hyderabad,Desserts,4.0,12
+R00092,"Smith, Montoya and Evans",Hyderabad,Biryani,4.5,10
+R00093,"Garcia, Humphrey and Baker",Hyderabad,Healthy,3.6,10
+R00094,Newton and Sons,Chennai,Fast Food,3.8,25
+R00095,Campbell-Clark,Hyderabad,Indian,3.8,11
+R00096,Harris-Walters,Chennai,Biryani,3.3,37
+R00097,Wagner-King,Hyderabad,Biryani,4.1,24
+R00098,Davis Group,Hyderabad,Healthy,4.1,37
+R00099,Williams-Cook,Delhi,Pizza,4.0,17
+R00100,Walsh LLC,Hyderabad,Healthy,3.9,17
+R00101,Figueroa PLC,Bangalore,Desserts,3.3,14
+R00102,"Patterson, Smith and Jones",Bangalore,Desserts,3.8,32
+R00103,"Mckee, Gardner and Davenport",Hyderabad,Pizza,3.8,33
+R00104,"Tran, Jordan and Williams",Bangalore,Desserts,3.6,40
+R00105,Nolan-Flynn,Mumbai,Biryani,3.9,11
+R00106,Nolan and Sons,Bangalore,Desserts,4.2,28
+R00107,"Wright, Garcia and Deleon",Bangalore,Pizza,4.9,36
+R00108,Dickson-Brady,Delhi,Healthy,4.1,15
+R00109,Hancock and Sons,Bangalore,Chinese,4.1,21
+R00110,Johnson-Doyle,Hyderabad,Indian,4.0,17
+R00111,Patton-Jenkins,Bangalore,Indian,3.0,28
+R00112,"Shields, Cochran and Adams",Mumbai,Chinese,4.0,34
+R00113,"Rodriguez, Brennan and Garrison",Hyderabad,Pizza,4.0,33
+R00114,Gonzalez Group,Hyderabad,Desserts,5.0,26
+R00115,Torres-Pope,Chennai,Pizza,3.9,23
+R00116,Walker Ltd,Chennai,Pizza,4.2,35
+R00117,Ross LLC,Bangalore,Biryani,4.0,13
+R00118,Rasmussen LLC,Hyderabad,Indian,3.4,38
+R00119,May-Ross,Bangalore,Fast Food,4.6,34
+R00120,"Rivera, Johnson and Wiley",Hyderabad,Fast Food,4.4,15
+R00121,White-Estes,Bangalore,Pizza,4.4,36
+R00122,Johnson-Carlson,Mumbai,Desserts,3.5,40
+R00123,Chandler-Edwards,Mumbai,Fast Food,4.7,32
+R00124,"Joyce, Wilson and Lam",Chennai,Fast Food,3.3,26
+R00125,Scott Ltd,Chennai,Desserts,4.3,17
+R00126,Smith-Frost,Mumbai,Chinese,5.0,18
+R00127,"Mcdaniel, Bentley and Mclaughlin",Bangalore,Fast Food,3.5,22
+R00128,Diaz Inc,Hyderabad,Desserts,3.7,16
+R00129,"Mccall, Hanson and Alvarado",Mumbai,Fast Food,4.0,11
+R00130,Cortez LLC,Hyderabad,Pizza,3.7,15
+R00131,"Parker, Ortiz and Powell",Delhi,Fast Food,3.2,36
+R00132,Spencer-Lee,Bangalore,Healthy,4.0,32
+R00133,"Bentley, Byrd and Orr",Mumbai,Pizza,3.5,20
+R00134,"Carroll, Sullivan and Bass",Mumbai,Healthy,4.2,22
+R00135,Mitchell-Jordan,Hyderabad,Indian,3.5,35
+R00136,"Lawson, Morris and Ramos",Chennai,Desserts,4.8,23
+R00137,"Lewis, Kennedy and Santana",Hyderabad,Biryani,3.6,13
+R00138,"Jackson, Miller and Robertson",Bangalore,Indian,3.8,21
+R00139,"Harvey, Davis and Crane",Delhi,Healthy,4.4,37
+R00140,Chambers and Sons,Chennai,Indian,3.4,17
+R00141,Hernandez Inc,Chennai,Chinese,4.1,27
+R00142,Riggs PLC,Bangalore,Indian,4.7,16
+R00143,Gibson Ltd,Delhi,Indian,3.2,34
+R00144,"Lee, Horton and Snyder",Chennai,Chinese,4.1,27
+R00145,Hernandez Ltd,Hyderabad,Desserts,4.1,39
+R00146,Stafford Inc,Bangalore,Chinese,4.4,18
+R00147,Robinson-Brock,Bangalore,Fast Food,3.4,28
+R00148,"Holmes, Williams and Wright",Bangalore,Fast Food,3.3,35
+R00149,Bryant Group,Mumbai,Indian,4.3,11
+R00150,"Schmidt, Hansen and Stewart",Chennai,Indian,4.1,40
+R00151,Salazar-Ball,Chennai,Indian,4.1,21
+R00152,"Simmons, Meadows and Griffin",Chennai,Pizza,4.2,26
+R00153,Manning Group,Hyderabad,Biryani,3.7,34
+R00154,Green-Wright,Mumbai,Desserts,4.1,21
+R00155,"Ramirez, Strickland and Washington",Hyderabad,Desserts,4.1,31
+R00156,Hill Inc,Bangalore,Biryani,3.6,23
+R00157,"Mitchell, Nelson and Flores",Delhi,Indian,4.9,26
+R00158,"Miller, Hernandez and Reyes",Hyderabad,Indian,4.2,28
+R00159,Mccarthy Inc,Mumbai,Pizza,3.4,28
+R00160,Russell-Daniels,Bangalore,Biryani,4.3,15
+R00161,Brown-Wall,Hyderabad,Desserts,3.5,24
+R00162,Stein-Silva,Bangalore,Desserts,4.4,12
+R00163,"Smith, Gilmore and Johnston",Hyderabad,Chinese,4.6,35
+R00164,Smith-Bell,Hyderabad,Healthy,3.6,32
+R00165,Castaneda-Ashley,Hyderabad,Fast Food,4.5,26
+R00166,Medina-Navarro,Delhi,Desserts,4.2,26
+R00167,"Hurst, Freeman and Nelson",Chennai,Pizza,4.4,35
+R00168,Johnson-Rogers,Hyderabad,Biryani,4.9,19
+R00169,"Yates, Ramsey and Pittman",Chennai,Fast Food,3.9,37
+R00170,Hooper PLC,Mumbai,Indian,3.6,38
+R00171,Meadows PLC,Mumbai,Chinese,3.6,16
+R00172,"Alvarado, Miller and Patterson",Delhi,Fast Food,3.6,12
+R00173,White-Green,Hyderabad,Fast Food,4.0,30
+R00174,Lewis-Murphy,Mumbai,Indian,4.2,35
+R00175,Ramirez-Bean,Bangalore,Chinese,4.1,34
+R00176,King-Miller,Chennai,Fast Food,4.4,37
+R00177,Curry Inc,Bangalore,Pizza,4.0,13
+R00178,Walker-Jones,Mumbai,Biryani,4.7,15
+R00179,"Williams, Johnson and Wright",Chennai,Chinese,3.9,12
+R00180,Howell and Sons,Chennai,Fast Food,5.0,21
+R00181,Wells Inc,Chennai,Indian,4.3,12
+R00182,"Gould, Marshall and Scott",Hyderabad,Desserts,3.6,34
+R00183,Jackson-Lawson,Mumbai,Biryani,3.5,25
+R00184,"Higgins, Strickland and Martin",Chennai,Healthy,4.2,38
+R00185,Rodriguez-Johnson,Mumbai,Desserts,3.9,39
+R00186,Johnston-Odonnell,Hyderabad,Indian,4.4,28
+R00187,Sanders-Espinoza,Mumbai,Indian,4.2,21
+R00188,Vargas Ltd,Chennai,Pizza,4.0,23
+R00189,Garcia LLC,Delhi,Desserts,3.6,14
+R00190,"Burke, Martinez and Riggs",Mumbai,Biryani,3.2,26
+R00191,Reed Group,Delhi,Biryani,3.8,21
+R00192,"Wood, Hunter and Peterson",Bangalore,Desserts,4.4,23
+R00193,Short-Garcia,Delhi,Pizza,4.1,18
+R00194,Reid-Poole,Bangalore,Fast Food,3.4,30
+R00195,"Hernandez, Thompson and Boyd",Bangalore,Desserts,4.1,35
+R00196,"Nelson, Morton and Medina",Hyderabad,Desserts,4.2,36
+R00197,Marshall-Petersen,Delhi,Indian,3.6,14
+R00198,"Adams, Christian and Rivas",Bangalore,Biryani,4.1,22
+R00199,Ramirez Group,Hyderabad,Fast Food,4.0,22
+R00200,Christensen PLC,Bangalore,Chinese,3.4,22
+R00201,"Barnett, Rogers and Snyder",Mumbai,Desserts,4.2,12
+R00202,White-Lewis,Chennai,Pizza,4.3,24
+R00203,Peterson-Beard,Delhi,Healthy,4.5,24
+R00204,"Beard, Peters and Black",Bangalore,Indian,4.5,15
+R00205,Miller Ltd,Bangalore,Pizza,3.3,34
+R00206,Freeman-Chang,Mumbai,Chinese,3.5,22
+R00207,"Alvarez, Joseph and West",Chennai,Indian,4.3,20
+R00208,Davis and Sons,Chennai,Fast Food,4.3,25
+R00209,Holt-Torres,Hyderabad,Desserts,4.3,33
+R00210,"Wood, Tran and Cooper",Mumbai,Indian,5.0,18
+R00211,"Pierce, Bell and Chavez",Mumbai,Indian,4.3,27
+R00212,King-Martinez,Hyderabad,Pizza,4.6,14
+R00213,Stewart Ltd,Hyderabad,Biryani,4.5,28
+R00214,"Tapia, Vaughn and Lee",Bangalore,Fast Food,4.3,34
+R00215,"Washington, Hardy and Bray",Mumbai,Indian,3.8,39
+R00216,"Carlson, Hooper and Wall",Chennai,Healthy,4.4,23
+R00217,Perez-White,Mumbai,Chinese,3.6,11
+R00218,Erickson and Sons,Hyderabad,Healthy,3.9,10
+R00219,Williams-Brown,Mumbai,Biryani,3.8,18
+R00220,Terry-Martinez,Hyderabad,Indian,4.0,14
+R00221,Garcia-Smith,Bangalore,Biryani,5.0,22
+R00222,Harrison-Alexander,Bangalore,Biryani,3.1,37
+R00223,Sheppard LLC,Mumbai,Healthy,4.3,23
+R00224,Wilson-Jones,Delhi,Chinese,3.2,31
+R00225,Jones-Soto,Chennai,Chinese,3.8,36
+R00226,Hernandez PLC,Bangalore,Indian,4.5,38
+R00227,Miller-Wright,Mumbai,Biryani,4.0,40
+R00228,"Duran, Obrien and Gibbs",Chennai,Chinese,3.5,16
+R00229,Rowe Group,Chennai,Pizza,3.6,25
+R00230,Kerr-Evans,Mumbai,Fast Food,4.3,32
+R00231,"Branch, Torres and Oliver",Hyderabad,Desserts,3.6,23
+R00232,"Choi, Garcia and Farmer",Chennai,Desserts,4.1,28
+R00233,"Clark, Guerrero and Moore",Mumbai,Healthy,4.0,10
+R00234,Arnold and Sons,Delhi,Healthy,3.7,38
+R00235,Ortiz Ltd,Delhi,Chinese,5.0,12
+R00236,"Harrison, Johnson and Roberts",Delhi,Fast Food,4.3,14
+R00237,Warner-Gibson,Chennai,Desserts,3.0,36
+R00238,"Hall, Baker and Moody",Chennai,Indian,4.1,14
+R00239,"Guerrero, Peck and Coleman",Mumbai,Chinese,3.7,25
+R00240,"Walker, Hernandez and Baker",Chennai,Indian,4.4,35
+R00241,Jones and Sons,Mumbai,Biryani,3.6,26
+R00242,Larson-Holloway,Bangalore,Pizza,3.9,40
+R00243,Gonzales-Harrison,Hyderabad,Desserts,4.3,24
+R00244,Lyons-Bender,Delhi,Indian,4.4,11
+R00245,"Fernandez, Kim and George",Hyderabad,Desserts,3.4,16
+R00246,Navarro-Munoz,Mumbai,Desserts,3.8,27
+R00247,Davis Ltd,Hyderabad,Fast Food,3.8,22
+R00248,"Matthews, Smith and Hubbard",Hyderabad,Biryani,3.7,16
+R00249,Johnston-Hines,Hyderabad,Desserts,4.9,28
+R00250,Ruiz Ltd,Bangalore,Biryani,4.2,36
+R00251,Moon-White,Chennai,Indian,3.4,19
+R00252,"Graham, Olsen and Costa",Chennai,Fast Food,4.5,36
+R00253,Bailey-Cook,Bangalore,Desserts,5.0,25
+R00254,"Garcia, Martin and Jenkins",Mumbai,Pizza,4.5,23
+R00255,Roberts-Landry,Chennai,Biryani,3.2,36
+R00256,"Johnson, Miller and King",Delhi,Pizza,3.8,26
+R00257,Cordova Group,Chennai,Indian,4.6,39
+R00258,"Bryan, Smith and Booth",Hyderabad,Pizza,3.6,23
+R00259,Gutierrez-Lopez,Chennai,Chinese,4.2,27
+R00260,Dean-Jimenez,Delhi,Chinese,4.4,27
+R00261,Wolf-Harris,Mumbai,Pizza,3.5,19
+R00262,"Anderson, Roberts and Gilmore",Mumbai,Desserts,4.0,19
+R00263,Martinez-Dudley,Delhi,Healthy,2.5,13
+R00264,"Lloyd, Mckinney and Collins",Bangalore,Healthy,3.5,36
+R00265,Tran Inc,Bangalore,Indian,3.9,30
+R00266,Gay Inc,Bangalore,Fast Food,3.4,39
+R00267,Valentine-Holland,Mumbai,Indian,4.8,25
+R00268,Jimenez Ltd,Delhi,Fast Food,3.3,13
+R00269,Hicks-Hill,Mumbai,Fast Food,3.8,28
+R00270,Baird-Sanchez,Bangalore,Desserts,4.1,19
+R00271,"Thomas, Lee and Greene",Mumbai,Chinese,4.7,17
+R00272,"Suarez, Shields and Hill",Mumbai,Fast Food,3.3,22
+R00273,Morgan-French,Bangalore,Chinese,4.6,37
+R00274,Hoover-Campbell,Mumbai,Indian,4.0,21
+R00275,Monroe-Carpenter,Mumbai,Pizza,3.5,39
+R00276,"Burns, Hernandez and Ryan",Mumbai,Indian,4.2,40
+R00277,Cook-Hines,Chennai,Healthy,4.1,17
+R00278,Gibson-Morris,Delhi,Biryani,3.7,18
+R00279,Pollard and Sons,Chennai,Biryani,4.0,36
+R00280,"Reyes, Chase and Jenkins",Mumbai,Desserts,3.8,17
+R00281,Garner-Thornton,Bangalore,Pizza,4.1,11
+R00282,Hughes-Alvarado,Bangalore,Indian,4.3,14
+R00283,"Pollard, Simpson and Johnson",Chennai,Healthy,4.8,36
+R00284,"Sanford, Rivera and Garcia",Delhi,Healthy,3.4,33
+R00285,Garcia-Lozano,Delhi,Biryani,5.0,20
+R00286,Bowen Group,Hyderabad,Fast Food,3.0,23
+R00287,"Booker, Jones and Harrington",Hyderabad,Fast Food,3.9,22
+R00288,Morgan-Schwartz,Hyderabad,Fast Food,4.3,30
+R00289,"Miller, Murphy and Craig",Mumbai,Healthy,4.1,11
+R00290,"James, Stewart and Higgins",Delhi,Pizza,3.7,14
+R00291,Brennan-Johnson,Mumbai,Desserts,3.9,15
+R00292,Young Ltd,Mumbai,Biryani,3.8,26
+R00293,Bright-Francis,Hyderabad,Pizza,3.7,17
+R00294,Good-Hodges,Bangalore,Desserts,4.4,35
+R00295,"Brennan, Wallace and Benson",Hyderabad,Fast Food,4.2,13
+R00296,Williams Inc,Delhi,Healthy,3.7,22
+R00297,Howard-Jordan,Chennai,Healthy,4.4,27
+R00298,Schmidt PLC,Hyderabad,Biryani,4.2,16
+R00299,"Sparks, Jackson and Miller",Bangalore,Indian,4.4,10
+R00300,Harvey-Allen,Mumbai,Indian,4.3,30
