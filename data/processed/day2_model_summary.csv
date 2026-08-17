@@ -1,0 +1,5 @@
+Dataset,Algorithm,Clusters,Silhouette_Score,Noise_Percentage,Primary_Model
+Customers,K-Means,2,0.2699,0.0,Yes
+Customers,DBSCAN,2,0.3228,30.2,No
+Restaurants,K-Means,2,0.2381,0.0,Yes
+Restaurants,DBSCAN,6,0.3251,71.67,No
