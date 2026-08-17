@@ -1,0 +1,9 @@
+Area,Finding
+Overall Sentiment,75.17% of reviews are positive
+Negative Feedback,12.85% of reviews are negative
+Top Complaint,"Delivery Issues - 1,501 reviews"
+Second Complaint,Service Issues - 812 reviews
+Third Complaint,Food Quality - 769 reviews
+Fourth Complaint,Order Issues - 392 reviews
+Best ML Model,SVM - 100% accuracy on test data
+VADER Performance,88% accuracy
