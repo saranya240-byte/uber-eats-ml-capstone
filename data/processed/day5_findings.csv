@@ -1,0 +1,12 @@
+Finding,Result
+Total orders analyzed,"20,000 orders"
+Hourly observations,"2,160 hours"
+Average hourly demand,Approximately 9.26 orders/hour
+Best forecasting model,ARIMA
+ARIMA MAE,2.4010 orders
+ARIMA RMSE,2.9819 orders
+ARIMA MAPE,32.3096%
+Prophet MAE,2.4089 orders
+SARIMA MAE,2.4095 orders
+Main limitation,Models struggle to predict sudden demand spikes and drops
+Business recommendation,"Add weather, promotions, events, traffic and other demand drivers"
