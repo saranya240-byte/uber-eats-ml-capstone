@@ -1,0 +1,6 @@
+Area,Key_Finding,Business_Action
+Customer Segmentation,Customer Cluster 0 is the highest-value and most frequent customer segment.,Prioritize retention of high-value customers and re-engage lower-frequency customers.
+Restaurant Segmentation,Restaurant Cluster 0 generates higher revenue but has substantially slower preparation and delivery times.,Improve preparation and delivery efficiency at high-revenue restaurants.
+Customer Experience,Delivery Issues are the largest identified source of customer complaints.,Investigate and reduce delivery-related delays.
+Delivery Prediction,Delivery distance and preparation time are the strongest delivery-time predictors.,"Use distance, preparation time, traffic, and weather information for delivery planning."
+Demand Forecasting,ARIMA provides a baseline forecast of approximately 9.26 orders per hour but struggles with sudden spikes.,Use ARIMA for baseline capacity planning and add external variables for improved spike prediction.

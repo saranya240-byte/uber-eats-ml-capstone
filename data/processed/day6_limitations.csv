@@ -1,0 +1,6 @@
+ML_Area,Model,Limitation
+Customer Segmentation,K-Means,Cluster labels describe groups in the available data and may change if features or customer behavior change.
+Restaurant Segmentation,K-Means,The two clusters summarize restaurant behavior but may not capture all operational or geographic differences.
+Sentiment Analysis,TF-IDF + LinearSVC,"TF-IDF-based sentiment classification may not fully understand sarcasm, context, or complex language."
+Delivery Time Prediction,Lasso Regression,The model depends on the available historical features and may not capture all real-time delivery conditions.
+Demand Forecasting,ARIMA,"ARIMA struggles to capture sudden demand spikes and does not directly incorporate external factors such as weather, promotions, events, or traffic."

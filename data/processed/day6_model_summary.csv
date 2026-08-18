@@ -1,0 +1,6 @@
+ML_Area,Selected_Model,Primary_Purpose,Model_Artifact
+Customer Segmentation,K-Means,Customer grouping,customer_kmeans.pkl
+Restaurant Segmentation,K-Means,Restaurant grouping,restaurant_kmeans.pkl
+Sentiment Analysis,LinearSVC + TF-IDF,Review classification,sentiment_svm.pkl
+Delivery Time Prediction,Lasso Regression,Delivery time prediction,lasso_delivery_model.pkl
+Demand Forecasting,ARIMA,Hourly demand forecasting,arima_demand_model.pkl

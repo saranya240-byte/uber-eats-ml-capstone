@@ -1,0 +1,2 @@
+Area,Finding,Evidence,Business_Impact,Recommendation
+Customer Segmentation,Cluster 0 represents the highest-value customer segment.,"Cluster 0 averages 8.74 orders and ₹5,554 total spend, compared with 4.93 orders and ₹2,746.46 for Cluster 1.",Cluster 0 contributes substantially higher customer value through greater order frequency and spending.,Prioritize retention and loyalty initiatives for Cluster 0 and use targeted re-engagement strategies to increase repeat orders from Cluster 1.

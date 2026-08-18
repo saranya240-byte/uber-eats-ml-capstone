@@ -1,0 +1,6 @@
+Area,Finding,Business_Recommendation
+Customer Segmentation,Cluster 0 contains the highest-value and most frequent customers.,Prioritize retention and loyalty programs for high-value customers and use targeted re-engagement campaigns for lower-engagement customers.
+Restaurant Segmentation,Restaurant Cluster 0 generates higher revenue but has slower preparation and delivery times.,"Prioritize operational improvements for high-revenue restaurants, especially preparation-time reduction and delivery coordination."
+Customer Experience,Delivery Issues are the largest identified complaint category.,Investigate delivery delays and improve coordination between restaurants and delivery partners to reduce customer complaints.
+Delivery Prediction,Delivery distance and preparation time are the strongest delivery-time predictors.,"Use delivery distance and restaurant preparation time when planning ETAs and allocating delivery capacity, with additional attention to high-traffic and rainy conditions."
+Demand Forecasting,ARIMA provides a stable baseline forecast but struggles with sudden demand spikes.,"Use ARIMA for baseline capacity planning and incorporate weather, promotions, events, traffic, and other external variables to better anticipate demand spikes."

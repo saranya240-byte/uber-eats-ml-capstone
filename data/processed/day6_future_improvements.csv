@@ -1,0 +1,6 @@
+ML_Area,Future_Improvement
+Customer Segmentation,Use additional behavioral features and periodically retrain segments as customer behavior changes.
+Restaurant Segmentation,"Add geographic, cuisine, demand, and operational features to create more detailed restaurant segments."
+Sentiment Analysis,Use advanced NLP or transformer-based models to capture context and improve sentiment classification.
+Delivery Time Prediction,"Add real-time traffic, weather, driver availability, and restaurant workload features."
+Demand Forecasting,"Add external variables such as weather, promotions, events, traffic, holidays, and time-based seasonal features."
