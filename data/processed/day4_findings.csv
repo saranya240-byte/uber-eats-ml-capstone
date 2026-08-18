@@ -1,0 +1,7 @@
+Finding,Result
+Most important prediction factor,Delivery distance
+Second important prediction factor,Preparation time
+Traffic finding,High traffic is associated with longer delivery times
+Weather finding,Rain is associated with longer delivery times
+Best performing model,Lasso Regression
+Average prediction error,3.15 minutes

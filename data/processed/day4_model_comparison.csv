@@ -1,0 +1,5 @@
+Model,Test_MAE,Test_RMSE,Test_R2,CV_Mean_R2,CV_Std_R2
+Linear Regression,3.1501,3.9631,0.95,0.9513,0.0015
+Random Forest,3.4526,4.3261,0.9405,0.941,0.0017
+Ridge Regression,3.15,3.963,0.95,0.9513,0.0015
+Lasso Regression,3.1476,3.9602,0.9501,0.9513,0.0015
